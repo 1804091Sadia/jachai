@@ -1,0 +1,56 @@
+{
+  "dir": "F:/Project/Jachai",
+  "slug": "jachai",
+  "name_en": "Jachai",
+  "name_bn": "যাচাই",
+  "package": "com.sadianova.jachai",
+  "description": "Jachai (যাচাই) — verify a job, internship, overseas job or scholarship before you apply. Red and green flags with evidence, a salary reality check, questions to ask, verification links and community reports — Bangla and English.",
+  "share_label_en": "Verify with Jachai",
+  "share_label_bn": "যাচাই করুন",
+  "share_mimes": ["text/plain", "image/*"],
+  "permissions": [],
+  "functions": ["reports.ts"],
+  "deps": {
+    "tesseract.js": "^7.0.0",
+    "@vercel/blob": "^3.0.1"
+  },
+  "bg_light": "#F7F5FC",
+  "bg_dark": "#110D1C",
+  "brand": "#6D3FD1",
+  "brand_dark": "#4A2696",
+  "brand_light": "#8D63EE",
+  "gradient": ["#8D63EE", "#4A2696"],
+  "theme_color": "#6D3FD1",
+  "light": {
+    "bg": "#F7F5FC", "surface": "#FFFFFF", "surface-2": "#F0ECF8", "border": "#E1DAEF",
+    "text": "#1A1328", "muted": "#615A72", "faint": "#928BA4",
+    "brand": "#6D3FD1", "brand-strong": "#5328B4", "brand-soft": "#EEE7FC", "on-brand": "#FFFFFF",
+    "ok": "#0E8A5F", "ok-soft": "#E2F4EC", "ok-border": "#B5DEC9",
+    "warn": "#B45F06", "warn-soft": "#FFF2E0", "warn-border": "#F2D2A9",
+    "danger": "#C62833", "danger-soft": "#FDECEE", "danger-border": "#F3C0C4",
+    "caution": "#8A6A00", "caution-soft": "#FFF8DB", "caution-border": "#EAD78A",
+    "accent": "#C77C00", "accent-soft": "#FFF5DC"
+  },
+  "dark": {
+    "bg": "#110D1C", "surface": "#181326", "surface-2": "#201A31", "border": "#2E2645",
+    "text": "#ECE7F6", "muted": "#ABA3C0", "faint": "#776F8D",
+    "brand": "#A98BFF", "brand-strong": "#C3AEFF", "brand-soft": "#271E45", "on-brand": "#120B24",
+    "ok": "#3CCB92", "ok-soft": "#10291F", "ok-border": "#1F4A39",
+    "warn": "#FFAE5C", "warn-soft": "#2C1F10", "warn-border": "#5A3B19",
+    "danger": "#FF6B75", "danger-soft": "#2D1517", "danger-border": "#5B252A",
+    "caution": "#EECB4F", "caution-soft": "#29240F", "caution-border": "#504518",
+    "accent": "#FFC24D", "accent-soft": "#2B2310"
+  },
+  "logo": [
+    { "d": "M24 8h16a5 5 0 0 1 5 5v5h-5v-4.5a.5.5 0 0 0-.5-.5h-15a.5.5 0 0 0-.5.5V18h-5v-5a5 5 0 0 1 5-5z", "web": "#4A2696", "icon": "#FFFFFF", "splash": "#4A2696" },
+    { "d": "M11 18h42a5 5 0 0 1 5 5v27a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6V23a5 5 0 0 1 5-5z", "web": "gradient", "icon": "#FFFFFF", "splash": "#6D3FD1" },
+    { "d": "M21 36.5l4.2-4.2 5.3 5.3 10.3-10.3 4.2 4.2-14.5 14.5z", "web": "#FFFFFF", "icon": "#6D3FD1", "splash": "#FFFFFF", "mono": false }
+  ],
+  "og": {
+    "title": "যাচাই",
+    "subtitle": "Jachai",
+    "lines": ["চাকরি, বিদেশে কাজ বা বৃত্তি — আবেদনের আগে যাচাই করুন", "Verify a job or opportunity before you apply"],
+    "pills": ["ফি চাইলেই সাবধান", "Free · Bangla &amp; English"]
+  },
+  "topics": ["job-scam", "scam-detection", "bangladesh", "bangla", "jobs", "overseas-employment", "scholarship", "community-reports", "pwa", "capacitor", "android", "react", "typescript", "nlp"]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "jachai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jachai (যাচাই) — verify a job, internship, overseas job or scholarship before you apply. Red and green flags with evidence, a salary reality check, questions to ask, verification links and community reports — Bangla and English.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "cap:sync": "vite build --mode app && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/clipboard": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.3",
+    "@fontsource/hind-siliguri": "^6.0.0",
+    "@vercel/blob": "^3.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "typescript": "~5.9",
+    "vite": "^8.4.6"
+  }
+}

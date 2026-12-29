@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Jachai · Verify before you apply</title>
+    <meta name="description" content="Jachai (যাচাই) checks job posts, overseas job offers, internships and scholarships for scam signs — with green flags, a salary reality check, questions to ask and community reports. Bangla and English." />
+    <meta name="theme-color" content="#F7F5FC" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Jachai" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jachai (যাচাই) — is this job real?" />
+    <meta property="og:description" content="Paste a job post or offer and see red flags, good signs, a salary check and what to ask — free, in Bangla and English." />
+    <meta property="og:image" content="/icons/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var th = JSON.parse(localStorage.getItem('jachai.theme') || 'null');
+        if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Jachai needs JavaScript. / যাচাই চালাতে জাভাস্ক্রিপ্ট প্রয়োজন।</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "Jachai (যাচাই) — Verify jobs & opportunities",
+  "short_name": "Jachai",
+  "description": "Verify a job post, overseas job offer, internship or scholarship before you apply — red and green flags, salary check, questions to ask and community reports.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5FC",
+  "theme_color": "#6D3FD1",
+  "lang": "bn",
+  "dir": "auto",
+  "categories": ["security", "business", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  },
+  "shortcuts": [
+    { "name": "My jobs", "url": "/?tab=saved", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Safe job search tips", "url": "/?tab=learn", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
