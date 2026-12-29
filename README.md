@@ -11,7 +11,7 @@ Jachai shows the **warning signs and the good signs** (with the exact words high
 **salary is realistic**, gives you **questions to ask the recruiter**, links to **verify the employer**,
 and shows **anonymous community reports** about the same phone numbers and websites.
 
-[**Open the web app**](https://jachai.vercel.app) ·
+[**Open the web app**](https://jachai-app.vercel.app) ·
 [**Download for Android (APK)**](https://github.com/1804091Sadia/jachai/releases/latest/download/Jachai.apk) ·
 [Report an issue](https://github.com/1804091Sadia/jachai/issues)
 
