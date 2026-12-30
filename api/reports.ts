@@ -37,14 +37,18 @@ const empty = (): Counts => ({ scam: 0, legit: 0, reasons: {}, updated: null });
 const HASH = /^[a-f0-9]{32}$/;
 const path = (h: string) => `counts/${h}.json`;
 
+// The Blob CDN serves compressed files with a weak ETag (W/"…"), but conditional writes
+// (ifMatch) only accept the strong form. Same hash, so strip the prefix.
+const strongEtag = (e: string | undefined) => (e ? e.replace(/^W\//, '') : e);
+
 async function read(h: string): Promise<{ counts: Counts; etag?: string }> {
   const res = await get(path(h), { access: 'private', useCache: false });
   if (!res) return { counts: empty() };
   const text = await new Response(res.stream).text();
   try {
-    return { counts: { ...empty(), ...(JSON.parse(text) as Counts) }, etag: res.blob.etag };
+    return { counts: { ...empty(), ...(JSON.parse(text) as Counts) }, etag: strongEtag(res.blob.etag) };
   } catch {
-    return { counts: empty(), etag: res.blob.etag };
+    return { counts: empty(), etag: strongEtag(res.blob.etag) };
   }
 }
 
